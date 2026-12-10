@@ -32,7 +32,7 @@ If you use this artifact, please cite the paper:
              for Permissioned Distributed Systems},
   author  = {Benarab, Massyl and Aoures, Younes},
   year    = {2026},
-  note    = {Preprint; artifact: this repository}
+  note    = {Documentation and artefact in this repo}
   doi     = {https://doi.org/10.5281/zenodo.21730117}
 }
 ```
